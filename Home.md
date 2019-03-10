@@ -1,4 +1,4 @@
-** Current Status of the App
+## Current Status of the App
 
 * Basic UI
 * Integrated Firebase
